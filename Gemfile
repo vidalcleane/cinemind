@@ -32,7 +32,7 @@ gem "image_processing", "~> 1.2"
 gem "ruby-openai", "~> 8.3"
 
 # Environment Variables
-gem "dotenv-rails", "~> 3.1"
+gem "dotenv-rails", "~> 3.2"
 
 group :development, :test do
   gem "debug", platforms: %i[ mri windows ]
