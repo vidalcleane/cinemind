@@ -4,7 +4,7 @@ ruby "~> 3.2.0"
 
 # Core
 gem "rails", "~> 7.1.0"
-gem "pg", "~> 1.5"
+gem "pg", "~> 1.6"
 gem "puma", ">= 5.0"
 gem "bootsnap", require: false
 
